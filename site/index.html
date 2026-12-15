@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="7lens is a software review framework being designed for LLMs and coding agents. Explore the project's purpose, context and current status.">
+  <meta name="theme-color" content="#ffffff">
+  <title>7lens | Software review, with evidence</title>
+  <style>
+    :root { color-scheme: light; --ink: #161616; --muted: #595959; --line: #d9d9df; --accent: #002fa7; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #fff; color: var(--ink); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+    .skip { position: absolute; top: -100px; left: 24px; padding: 12px; background: #fff; z-index: 1; }
+    .skip:focus { top: 12px; }
+    .page { width: min(1120px, calc(100% - 80px)); margin-inline: auto; }
+    header { min-height: 100px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
+    .wordmark { color: var(--ink); font-size: 30px; font-weight: 700; letter-spacing: -1.8px; text-decoration: none; }
+    nav { display: flex; align-items: center; gap: 28px; font-size: 14px; }
+    nav a { color: var(--ink); text-decoration: none; }
+    .hero { display: grid; grid-template-columns: 1fr 280px; gap: 70px; padding: 80px 0 72px; }
+    .eyebrow { margin: 0 0 22px; color: var(--accent); font-size: 15px; font-weight: 600; }
+    h1 { margin: 0; font-size: clamp(44px, 5.8vw, 76px); line-height: 1.02; font-weight: 500; letter-spacing: -.065em; }
+    h1 span { display: block; color: var(--accent); }
+    .intro { max-width: 540px; margin: 26px 0 0; font-size: 19px; line-height: 1.6; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 28px; font-size: 15px; font-weight: 600; }
+    .status { align-self: start; border-top: 4px solid var(--accent); padding-top: 18px; }
+    .status h2 { margin: 0 0 28px; font-size: 14px; font-weight: 500; color: var(--muted); }
+    .status strong { display: block; font-size: 32px; line-height: 1.1; font-weight: 500; letter-spacing: -.04em; }
+    .status p { margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: var(--muted); }
+    .section { display: grid; grid-template-columns: 210px 1fr; gap: 40px; padding: 32px 0; border-top: 1px solid var(--line); }
+    .section h2 { display: flex; gap: 22px; margin: 0; font-size: 17px; font-weight: 500; line-height: 1.5; }
+    .number { color: var(--accent); font-size: 14px; font-variant-numeric: tabular-nums; }
+    .copy p { max-width: 740px; margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: var(--muted); }
+    .copy p:last-child { margin-bottom: 0; }
+    .copy ul { list-style: none; padding: 0; margin: 20px 0 0; }
+    .copy li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.6; color: var(--muted); }
+    .copy li strong { color: var(--ink); font-weight: 500; }
+    footer { display: flex; justify-content: space-between; gap: 24px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    footer p { margin: 0; }
+    @media (max-width: 800px) {
+      .page { width: calc(100% - 40px); }
+      header { min-height: 80px; }
+      nav { gap: 18px; font-size: 13px; }
+      .hero { grid-template-columns: 1fr; gap: 36px; padding: 48px 0; }
+      .status { max-width: 480px; }
+      .status h2 { margin-bottom: 14px; }
+      .section { grid-template-columns: 1fr; gap: 20px; padding: 28px 0; }
+      footer { flex-direction: column; gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header>
+      <a class="wordmark" href="./" aria-label="7lens home">7lens</a>
+      <nav aria-label="Main navigation">
+        <a href="#context">Context</a>
+        <a href="#status">Status</a>
+        <a href="https://github.com/Y7-Labs/7lens">GitHub</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">A software review framework for LLMs and coding agents</p>
+          <h1>Software review,<span>with evidence.</span></h1>
+          <p class="intro">7lens is being designed to help agents investigate defects, understand technical debt and check whether code matches the project's intent.</p>
+          <div class="links">
+            <a href="https://github.com/Y7-Labs/7lens/blob/main/docs/PROBLEM.md">Read the product brief</a>
+            <a href="https://github.com/Y7-Labs/7lens/blob/main/docs/SPEC.md">Explore the specification</a>
+          </div>
+        </div>
+        <aside class="status" aria-labelledby="current-status">
+          <h2 id="current-status">Current status</h2>
+          <strong>Design stage</strong>
+          <p>The product design and specification are available. Implementation has not started.</p>
+        </aside>
+      </div>
+      <section class="section" id="context" aria-labelledby="context-title">
+        <h2 id="context-title"><span class="number" aria-hidden="true">01</span>Context</h2>
+        <div class="copy">
+          <p>A plausible review comment is not enough. A useful finding needs context, a clear consequence and evidence tied to the source being reviewed.</p>
+          <p>7lens aims to connect requirements, architecture, code, tests, documentation and agent rules. It is designed to work with existing agents and team methods, while retaining validated experience for future reviews.</p>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="approach-title">
+        <h2 id="approach-title"><span class="number" aria-hidden="true">02</span>Planned approach</h2>
+        <div class="copy">
+          <p>An agent requests a review. 7lens would prepare the relevant project context, investigate hypotheses with controlled experiments, and return a concise assessment with evidence and explicit uncertainty.</p>
+          <p>The design combines native Git snapshots, an Agent Zero Linux environment, configurable review methods and scoped memory. Proposed fixes require authorization and verification.</p>
+        </div>
+      </section>
+      <section class="section" id="status" aria-labelledby="status-title">
+        <h2 id="status-title"><span class="number" aria-hidden="true">03</span>Project status</h2>
+        <div class="copy">
+          <p>This is a new product starting from its design. There is no implemented 7lens runtime or release to install yet.</p>
+          <ul>
+            <li><strong>Available:</strong> research, product requirements, specification, system design and software architecture.</li>
+            <li><strong>Next:</strong> implement and verify the first review flow against an exact Git snapshot.</li>
+            <li><strong>Still to validate:</strong> Agent Zero control and isolation, safe replay, memory effectiveness, format efficiency and adapter interoperability.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>7lens, a Y7 Labs project.</p>
+      <a href="https://github.com/Y7-Labs/7lens/tree/main/docs">Design documents on GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>

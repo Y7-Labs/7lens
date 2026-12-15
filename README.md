@@ -8,7 +8,7 @@ The design specifies a modular Go application with a DDD core, native Git integr
 
 ## Project status
 
-This repository contains the product design and specification only. Implementation has not started. Integration behavior, isolation, safe replay, format efficiency and interoperability still require executable validation. Earlier implementation files are available in Git history.
+This repository contains the product design and specification, plus a static project presentation. Implementation has not started. Integration behavior, isolation, safe replay, format efficiency and interoperability still require executable validation. Earlier implementation files are available in Git history.
 
 ## Documentation
 
@@ -19,3 +19,7 @@ This repository contains the product design and specification only. Implementati
 5. [Software architecture](docs/ARCHITECTURE.md): components, adapters and deployment.
 
 The [document index](docs/README.md) records the source archive and documentary roles. [TODO.md](TODO.md) is the work queue; [PROGRESS.md](PROGRESS.md) records observed checks. See [AGENTS.md](AGENTS.md), [REVIEW.md](REVIEW.md) and [AI_USAGE.md](AI_USAGE.md) for contribution guidance.
+
+## Project page
+
+The [project presentation](https://y7-labs.github.io/7lens/) describes the purpose, context and current status. It replaces the former documentation website. Design documents remain in this repository. The page is a standalone `site/index.html`; GitHub Pages publishes only `site/`, without a documentation generator or JavaScript dependencies.
