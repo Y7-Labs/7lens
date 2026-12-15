@@ -4,7 +4,7 @@
 date: "2026-12-15"
 contributor: "TheY4NN777"
 tool_or_model: "Codex; exact runtime model identifier unavailable"
-purpose: "Replace the former documentation website with a simple project presentation and context; display Implementation in progress as requested by the owner."
+purpose: "Replace the former documentation website with a project presentation covering investigation, reproduction, authorized remediation, verification and evaluated improvement across reviews; display Implementation in progress as requested by the owner."
 repository_or_source_context: "7lens product brief and specification; owner-requested static page; base f8cc397abfc252376cf57d1c3b09613fba9cfbcc"
 files_or_sections_affected:
   - "site/index.html"

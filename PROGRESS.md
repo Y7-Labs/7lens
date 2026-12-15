@@ -39,3 +39,10 @@ Observed verification:
 Publication is performed through a task PR to `develop`, then a separate promotion to `main`, retaining commits without squash. The live page and former documentation routes must be checked after deployment before reporting replacement complete.
 
 The owner subsequently requested the simpler public status "Implementation in progress". Updated the page, README and live queue accordingly. This is a project-status statement, not a claim that a particular runtime capability or release has passed acceptance.
+
+
+## 2026-12-15: complete the project presentation
+
+The first static presentation deployed successfully through GitHub Actions run 49435036742. The owner then requested a fuller description of reproduction, remediation and improvement across reviews. Reread the product journeys, seven review levels, memory contracts, domain behavior and execution/Git boundaries. Updated the headline, introduction, metadata and planned-capability summary to cover the complete workflow, including evaluated learning, authorized fixes, regression verification, source freshness, team policies and budgets. README positioning is aligned; legacy references remain confined to its existing section. No normative product document changed.
+
+Observed follow-up verification: headless Chrome layout/DOM checks passed again at 1440, 390 and 320 pixels after the content expansion; desktop and mobile screenshots inspected. `git diff --check` passed. Live initial presentation returned HTTP 200; `/7lens/docs/intro`, `/7review/docs/intro` and the former JavaScript asset returned HTTP 404. GitHub description now also names reproduction, authorized remediation, verification and learning. The refined text is published through the same task branch and a separate main promotion.

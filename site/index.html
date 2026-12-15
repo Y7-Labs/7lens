@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="7lens is a software review framework being designed for LLMs and coding agents. Explore the project's purpose, context and current status.">
+  <meta name="description" content="7lens helps LLMs and agents investigate and reproduce defects, remediate with authorization, verify fixes and improve review methods through validated experience. Implementation in progress.">
   <meta name="theme-color" content="#ffffff">
-  <title>7lens | Software review, with evidence</title>
+  <title>7lens | Investigate. Reproduce. Remediate. Improve.</title>
   <style>
     :root { color-scheme: light; --ink: #161616; --muted: #595959; --line: #d9d9df; --accent: #002fa7; }
     * { box-sizing: border-box; }
@@ -23,7 +23,7 @@
     nav a { color: var(--ink); text-decoration: none; }
     .hero { display: grid; grid-template-columns: 1fr 280px; gap: 70px; padding: 80px 0 72px; }
     .eyebrow { margin: 0 0 22px; color: var(--accent); font-size: 15px; font-weight: 600; }
-    h1 { margin: 0; font-size: clamp(44px, 5.8vw, 76px); line-height: 1.02; font-weight: 500; letter-spacing: -.065em; }
+    h1 { margin: 0; font-size: clamp(42px, 4.7vw, 64px); line-height: 1.08; font-weight: 500; letter-spacing: -.06em; }
     h1 span { display: block; color: var(--accent); }
     .intro { max-width: 540px; margin: 26px 0 0; font-size: 19px; line-height: 1.6; color: var(--muted); }
     .links { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 28px; font-size: 15px; font-weight: 600; }
@@ -39,6 +39,10 @@
     .copy ul { list-style: none; padding: 0; margin: 20px 0 0; }
     .copy li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.6; color: var(--muted); }
     .copy li strong { color: var(--ink); font-weight: 500; }
+    .copy .capabilities { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+    .capabilities h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.3; font-weight: 500; color: var(--ink); }
+    .capabilities p { margin: 0; font-size: 15px; line-height: 1.65; }
+    .copy .capabilities li { padding: 18px 0; }
     footer { display: flex; justify-content: space-between; gap: 24px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
     footer p { margin: 0; }
     @media (max-width: 800px) {
@@ -49,6 +53,7 @@
       .status { max-width: 480px; }
       .status h2 { margin-bottom: 14px; }
       .section { grid-template-columns: 1fr; gap: 20px; padding: 28px 0; }
+      .copy .capabilities { grid-template-columns: 1fr; }
       footer { flex-direction: column; gap: 12px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -68,9 +73,9 @@
     <main id="main">
       <div class="hero">
         <div>
-          <p class="eyebrow">A software review framework for LLMs and coding agents</p>
-          <h1>Software review,<span>with evidence.</span></h1>
-          <p class="intro">7lens is being designed to help agents investigate defects, understand technical debt and check whether code matches the project's intent.</p>
+          <p class="eyebrow">Research-driven software review for LLMs and coding agents</p>
+          <h1>Investigate. Reproduce.<span>Remediate. Improve.</span></h1>
+          <p class="intro">7lens is being built to investigate defects, reproduce failures, prepare authorized corrections and verify their outcomes. It learns from validated experience to improve how future reviews are conducted.</p>
           <div class="links">
             <a href="https://github.com/Y7-Labs/7lens/blob/main/docs/PROBLEM.md">Read the product brief</a>
             <a href="https://github.com/Y7-Labs/7lens/blob/main/docs/SPEC.md">Explore the specification</a>
@@ -85,15 +90,23 @@
       <section class="section" id="context" aria-labelledby="context-title">
         <h2 id="context-title"><span class="number" aria-hidden="true">01</span>Context</h2>
         <div class="copy">
-          <p>A plausible review comment is not enough. A useful finding needs context, a clear consequence and evidence tied to the source being reviewed.</p>
-          <p>7lens aims to connect requirements, architecture, code, tests, documentation and agent rules. It is designed to work with existing agents and team methods, while retaining validated experience for future reviews.</p>
+          <p>A suspected defect needs investigation. A correction needs verification. And the next review should benefit from what worked, what failed and what was learned.</p>
+          <p>7lens extends existing LLMs and coding agents with research-informed methods, real experiments and a controlled learning loop. Its goal is to reduce unsupported findings, repeated investigations and unverified fixes while keeping developers in control.</p>
         </div>
       </section>
       <section class="section" aria-labelledby="approach-title">
         <h2 id="approach-title"><span class="number" aria-hidden="true">02</span>Planned approach</h2>
         <div class="copy">
-          <p>An agent requests a review. 7lens would prepare the relevant project context, investigate hypotheses with controlled experiments, and return a concise assessment with evidence and explicit uncertainty.</p>
-          <p>The design combines native Git snapshots, an Agent Zero Linux environment, configurable review methods and scoped memory. Proposed fixes require authorization and verification.</p>
+          <p>One review request starts a traceable investigation. The design covers the full cycle from understanding the source to reproducing an issue, checking a correction and learning a better review method.</p>
+          <ul class="capabilities">
+            <li><h3>Investigate and reproduce</h3><p>Test hypotheses through controlled experiments in an Agent Zero Linux workspace. Distinguish confirmed, refuted and inconclusive findings.</p></li>
+            <li><h3>Remediate and verify</h3><p>Prepare a scoped patch, apply it only with authorization, then run targeted and regression checks against the correct source.</p></li>
+            <li><h3>Hunt debt and misalignment</h3><p>Connect requirements, architecture, code, tests, documentation and agent rules to investigate contradictions and consequential technical debt.</p></li>
+            <li><h3>Learn across reviews</h3><p>Retain experiences, project knowledge and reusable procedures within authorized scopes. Evaluate improvements against baselines before trusted promotion and reuse.</p></li>
+            <li><h3>Keep history traceable</h3><p>Bind evidence to exact Git snapshots. Inspect, resume or fork investigations without confusing checkpoints with source history or undoing real effects.</p></li>
+            <li><h3>Adapt to the team</h3><p>Configure lenses, methods, checks, permissions and resource budgets. Return concise results, coverage and uncertainty, with detailed evidence on demand.</p></li>
+          </ul>
+          <p>Learning is measured, not assumed: compare review quality, false positives, time and total cost. A remembered result never replaces a fresh check on changed code.</p>
         </div>
       </section>
       <section class="section" id="status" aria-labelledby="status-title">
@@ -102,7 +115,7 @@
           <p>7lens is under active development. No release is available to install yet.</p>
           <ul>
             <li><strong>Available:</strong> research, product requirements, specification, system design and software architecture.</li>
-            <li><strong>Next:</strong> implement and verify the first review flow against an exact Git snapshot.</li>
+            <li><strong>In progress:</strong> implementation of the review, investigation, remediation and learning workflow defined by the design.</li>
             <li><strong>Still to validate:</strong> Agent Zero control and isolation, safe replay, memory effectiveness, format efficiency and adapter interoperability.</li>
           </ul>
         </div>
