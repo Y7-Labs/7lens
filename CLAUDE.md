@@ -1,3 +1,5 @@
+> For the new 7lens product, follow [AGENTS.md](AGENTS.md) and the [ETF v1.5 baseline](docs/README.md). The retained guidance below applies only to the existing 7review runtime and does not constrain the new design.
+
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
@@ -77,7 +79,7 @@ Package responsibilities — keep new code aligned to these boundaries:
 - `agent/ui`: Lip Gloss-based renderers shared by setup, status, and chat surfaces.
 
 Full component diagrams, the review lifecycle sequence, the state machine, and the corpus graph
-retrieval design are in `docs/architecture.md` — read it before making non-trivial pipeline or context-
+retrieval design are in `docs/legacy-architecture.md` — read it before making non-trivial pipeline or context-
 selection changes. Current implementation state, known review-quality limits, and the finding-strength
 gate design are in `STATUS.md`.
 
