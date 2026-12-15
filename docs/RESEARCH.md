@@ -1,8 +1,8 @@
 # 00 : Research: evidence, methods and technical choices
 
-Document control: ETF v1.5 documentary baseline recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
+Document control: product design from source edition 1.5, recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
 
-**ETF:** Research (continuous) · **Status:** Proposed research program · **Date:** 2026-12-15
+**Stage:** Research (continuous) · **Status:** Proposed research program · **Date:** 2026-12-15
 
 ## Research question
 

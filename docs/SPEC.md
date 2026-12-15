@@ -1,8 +1,8 @@
 # 02 : Software Requirements Specification (SRS)
 
-Document control: ETF v1.5 documentary baseline recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
+Document control: product design from source edition 1.5, recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
 
-**ETF:** Frame · **Status:** Proposed normative behavior · **Date:** 2026-12-15
+**Stage:** Frame · **Status:** Proposed normative behavior · **Date:** 2026-12-15
 
 Requirements specify **observable behavior**, not code package names. Each `FR-*` or `QR-*` needs an acceptance fixture before a claim of delivery. `Must` is a target requirement, not a claim about existing software.
 
@@ -335,4 +335,4 @@ Every implementation story ties to `FR/QR/INV/AC`, one observable result, and so
 Each slice must expose one useful end-to-end behavior; avoid designing a full “universal agent platform” first.
 
 
-This sequence is design guidance from ETF v1.5, not an implementation report. Detailed stories must follow section 11 before Build begins. [TODO.md](../TODO.md) is the sole live queue; [PROGRESS.md](../PROGRESS.md) records observed evidence.
+This sequence is design guidance from source edition 1.5, not an implementation report. Detailed stories must follow section 11 before Build begins. [TODO.md](../TODO.md) is the sole live queue; [PROGRESS.md](../PROGRESS.md) records observed evidence.
