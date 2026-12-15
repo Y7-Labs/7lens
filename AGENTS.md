@@ -1,3 +1,17 @@
+# Working on 7lens
+
+## Documentary baseline and current work
+
+7lens is a new product specified by [ETF v1.5](docs/README.md). Read [TODO.md](TODO.md), [SPEC.md](docs/SPEC.md) and [PROGRESS.md](PROGRESS.md) before implementation. [PROBLEM.md](docs/PROBLEM.md) owns product intent, [DESIGN.md](docs/DESIGN.md) owns domain semantics and [ARCHITECTURE.md](docs/ARCHITECTURE.md) owns software boundaries. Existing 7review source is a reuse candidate, not the new product architecture.
+
+Follow ETF Frame, Design, Build and Verify. Preserve the ZIP's decisions, requirement identifiers, candidate qualifications and open technical gates. Do not silently expand scope or claim new-product delivery from historical tests. SPEC is the single specification and sequencing owner; TODO is the sole live queue; PROGRESS records observed commands, failures and limitations. Do not add another specification, roadmap or per-story status document.
+
+For material assisted contributions, follow [AI_USAGE.md](AI_USAGE.md) and create one dated record under `docs/ai-usage/`. Record observed evidence only; leave human review and closure pending until actually recorded by the owner. Use [REVIEW.md](REVIEW.md) for review expectations. Public documentation uses plain English and simple punctuation.
+
+## Existing runtime guidance
+
+The following retained instructions apply when maintaining the existing 7review implementation. They do not impose its layout, integrations or dependencies on the new 7lens design. For new-product requirements, the ETF v1.5 documents above govern.
+
 # Repository Guidelines
 
 ## Project Structure & Module Organization
