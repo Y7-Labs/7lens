@@ -8,7 +8,7 @@ The design specifies a modular Go application with a DDD core, native Git integr
 
 ## Project status
 
-This repository contains the product design and specification only. Implementation has not started. Integration behavior, isolation, safe replay, format efficiency and interoperability still require executable validation. Earlier implementation files are available in Git history.
+This repository contains the product design and specification, plus a static project presentation. Implementation is in progress. Integration behavior, isolation, safe replay, format efficiency and interoperability still require executable validation. Earlier implementation files are available in Git history.
 
 ## Documentation
 
@@ -19,3 +19,18 @@ This repository contains the product design and specification only. Implementati
 5. [Software architecture](docs/ARCHITECTURE.md): components, adapters and deployment.
 
 The [document index](docs/README.md) records the source archive and documentary roles. [TODO.md](TODO.md) is the work queue; [PROGRESS.md](PROGRESS.md) records observed checks. See [AGENTS.md](AGENTS.md), [REVIEW.md](REVIEW.md) and [AI_USAGE.md](AI_USAGE.md) for contribution guidance.
+
+## Project page
+
+The [project presentation](https://y7-labs.github.io/7lens/) describes the purpose, context and current status. It replaces the former documentation website. Design documents remain in this repository. The page is a standalone `site/index.html`; GitHub Pages publishes only `site/`, without a documentation generator or JavaScript dependencies.
+
+## Legacy 7review
+
+7review is the earlier implementation. The new 7lens design starts independently; the legacy source is retained in Git history for reference.
+
+| Branch history | Last revision containing the legacy implementation |
+| --- | --- |
+| `main`, before the documentation-only reset | [ab57e83](https://github.com/Y7-Labs/7lens/tree/ab57e83749894893c216f8d34e69a3aa6848bb29) |
+| `develop`, before the documentation-only reset | [ab57e83](https://github.com/Y7-Labs/7lens/tree/ab57e83749894893c216f8d34e69a3aa6848bb29) |
+
+The last original 7review baseline was [79826c7](https://github.com/Y7-Labs/7lens/commit/79826c7a84afa4ea774d2e7c13a0fbe928d7f131), following the last runtime change, [44d59e6: inspect exact model actions](https://github.com/Y7-Labs/7lens/commit/44d59e6f3377bf652a3ebb0e17e1561c61117ecd). These links point to immutable historical revisions; current `main` and `develop` follow the new 7lens design.
