@@ -1,29 +1,23 @@
-# 7lens observed evidence
+# Observed work and evidence
 
-## 2026-12-15: ETF v1.5 documentary baseline
+## 2026-12-15: documentation-only product starting point
 
-Scope: six ZIP documents imported into canonical Tak-style roles, documentation governance and navigation updated, existing runtime source unchanged. The ZIP's implementation-order section is retained in SPEC rather than duplicated in architecture. Historical root documents and `docs/legacy-architecture.md` retain their content below a new-product navigation notice.
+The owner clarified that the new product must start with the supplied documents alone. The earlier import incorrectly kept the previous implementation alongside the new specification and used the source archive's framework label as the design name. This reset corrects both issues on `docs/product-design-reset`, based on `ab57e83749894893c216f8d34e69a3aa6848bb29`.
 
-Sources actually read:
+Removed the previous source, tests, manifests, deployment, workflows, documentation site, examples, configuration and old specifications. Retained the six supplied design documents in the existing canonical documentary roles, plus the README and contribution guidance. Earlier files remain available in Git history.
 
-- `7lens-ETF-memory-domain-v1.5.zip`, six Markdown members.
-- 7lens base revision `79826c7a84afa4ea774d2e7c13a0fbe928d7f131`.
-- Tak revision `20ac235d756f7ea192bbd5cf427056c2459395c8`: `docs/`, `AGENTS.md`, `AI_USAGE.md`, `README.md`, and `REVIEW.md`.
+7lens is the product name. Source edition 1.5 identifies the imported archive, not a released software version. The source filename and digest remain in the document index for traceability. Product requirements, acceptance identifiers and original technical validation gates are retained.
 
-Observed acquisition: initial GitHub web/clone/API attempts failed due to access or DNS errors. `git ls-remote` and subsequent `git fetch` succeeded for both repositories. Only `main` existed remotely for 7lens; local `develop` was initialized at the unchanged base before the documentary commit. One task branch, `docs/etf-v1.5-baseline`, carries this deliverable.
-
-Verification results are recorded below after execution. Runtime tests and live integration probes are NOT RUN: this deliverable changes documentation only. No claim is made that the new design is implemented, technically qualified or released. Original source citations are retained without independent revalidation.
-
-The previous `docs/architecture.md` was renamed to `docs/legacy-architecture.md` to avoid a case-only collision with the canonical `docs/ARCHITECTURE.md`. Its original content is preserved; CLAUDE.md points to that historical path and delegates new-product guidance to AGENTS.md.
+Observed checks and publication results are recorded below. Runtime tests are not applicable: this starting point contains no runtime implementation. No implementation, integration or release readiness is claimed.
 
 Observed checks:
 
-- `python3 /tmp/check-7lens-docs.py`: PASS. Six source-content comparisons after declared editorial transformations; unchanged nine-slice relocation; source archive SHA-256; 57 local Markdown targets/anchors; documentation-only tracked diff; historical document body preservation; case-insensitive path uniqueness. The inspection script is temporary tooling, not a new product test or runtime dependency.
-- Initial `git diff --check`: PASS for tracked changes only. Staged `git diff --cached --check` then reported trailing whitespace inherited from Markdown hard breaks in the newly imported ZIP files. Replaced the two-space hard-break syntax with explicit backslash hard breaks, preserving rendered line breaks. The staged check is rerun after this correction.
-- Runtime tests: NOT RUN, no runtime source changes.
-- Mermaid rendering and external citation validation: NOT RUN; no rendering or external factual qualification claim.
+- `python3 /tmp/check-7lens-reset.py`: PASS. All six supplied document bodies preserved after declared filename, naming, stage-label, punctuation and hard-break adaptations; source archive digest and unchanged nine-slice relocation verified.
+- Documentation-only tree: PASS, exactly 13 Markdown files; no source, package manifests, deployment files, workflows or old specifications remain.
+- Local Markdown links and anchors: PASS, 60 targets.
+- Product naming: PASS; the source framework label occurs only in the exact archive/member names used for provenance.
+- `git diff --check`: PASS.
+- GitHub description updated with `gh repo edit`, then verified with `gh repo view`.
+- Runtime tests and integration probes: not applicable to this documentation-only starting point. Diagram rendering and original external citation revalidation: NOT RUN.
 
-- Final `python3 /tmp/check-7lens-docs.py`: PASS after hard-break syntax correction, including all six source comparisons and 57 local targets/anchors.
-- Final `git diff --cached --check`: PASS after staging the imported files.
-
-Human review, technical acceptance and release readiness remain pending.
+Publication is prepared as one commit and one pull request from `docs/product-design-reset` into `develop`. This correction does not merge or promote itself to `main`.

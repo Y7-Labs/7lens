@@ -1,8 +1,8 @@
 # 04 : Software Architecture
 
-Document control: ETF v1.5 documentary baseline recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
+Document control: product design from source edition 1.5, recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
 
-**ETF:** Design · **Status:** Proposed greenfield architecture · **Date:** 2026-12-15
+**Stage:** Design · **Status:** Proposed greenfield architecture · **Date:** 2026-12-15
 
 ## 1. Architecture in one paragraph
 
@@ -76,7 +76,7 @@ Go has `struct`, methods, interfaces and composition rather than classical inher
       providers/                optional model clients
       ci/                       SCM and CI input/output
   skills/                      optional portable review methods
-  docs/                        ETF and developer instructions
+  docs/                        Product design and developer instructions
 ```
 
 **Do not introduce one package per concept**. Name packages according to real invariants and dependency needs once implementing. Do not import infrastructure into domain packages. Small interfaces are defined near their consumers.
@@ -310,7 +310,7 @@ Avoid unsafe retries; model-generated steps cannot bypass budgets. **Token savin
 
 ## 14. Implementation order (minimal vertical slices)
 
-The unchanged ETF v1.5 slice sequence is owned by [SPEC.md](SPEC.md#12-implementation-order-minimal-vertical-slices). [TODO.md](../TODO.md) owns live status.
+The implementation slice sequence from source edition 1.5 is owned by [SPEC.md](SPEC.md#12-implementation-order-minimal-vertical-slices). [TODO.md](../TODO.md) owns live status.
 
 ## 15. Architecture acceptance and risks
 
