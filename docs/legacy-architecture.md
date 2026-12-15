@@ -1,3 +1,5 @@
+> Historical 7review document. The current 7lens product baseline is [ETF v1.5](README.md). This document does not govern the new design or report its implementation status.
+
 # 7review Architecture
 
 7review is a Go review service for GitHub pull requests and GitLab merge
