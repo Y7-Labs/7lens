@@ -2,7 +2,9 @@
 
 **7lens helps LLMs and agents conduct better software reviews.**
 
-7lens is a research-informed software review framework for existing LLMs and coding agents. It is designed to investigate suspected defects, technical debt and inconsistencies between requirements, architecture, code, tests, documentation and agent rules, with evidence tied to the reviewed source.
+7lens is a research-driven software review framework for existing LLMs and coding agents. It is designed to investigate and reproduce defects, hunt technical debt, and check alignment between requirements, architecture, code, tests, documentation and agent rules. With authorization, it prepares corrections and verifies their outcomes against the reviewed source.
+
+A controlled Memory & Learning loop retains review experiences, project knowledge and evaluated procedures. The goal is to improve future reviews through validated outcomes, baseline comparisons and trusted promotion, with fresh evidence required when the source changes.
 
 The design specifies a modular Go application with a DDD core, native Git integration, configurable review methods, an Agent Zero Linux environment for controlled experiments, and scoped Memory & Learning. It returns compact assessments and evidence references; fixes require explicit authorization.
 
