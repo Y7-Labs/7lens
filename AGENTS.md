@@ -1,6 +1,6 @@
 # Working on 7lens
 
-7lens is a new software review product. This repository currently contains its design and specification only. Read [TODO.md](TODO.md), [SPEC.md](docs/SPEC.md) and [PROGRESS.md](PROGRESS.md) before implementation.
+7lens is a new software review product. This repository currently contains its design, specification and a static project presentation in `site/index.html`. Read [TODO.md](TODO.md), [SPEC.md](docs/SPEC.md) and [PROGRESS.md](PROGRESS.md) before implementation.
 
 ## Documentary responsibilities
 
