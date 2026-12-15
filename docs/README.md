@@ -1,6 +1,6 @@
-# 7lens : Engineering Thinking Framework (ETF)
+# 7lens product design
 
-Document control: ETF v1.5 documentary baseline recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
+Document control: product design from source edition 1.5, recorded on 2026-12-15. Original proposal, candidate and validation qualifications remain in force; recording this edition does not establish implementation or release readiness. See [documentation governance](README.md#documentation-governance).
 
 **Edition:** 1.5 : Greenfield product specification (scoped Memory & Learning domain)\
 **Date:** 2026-12-15\
@@ -12,7 +12,7 @@ This folder designs **7lens as a new product**. It does not assume the package l
 
 ## Read in this order
 
-| ETF activity | File | Main question |
+| Design activity | File | Main question |
 |---|---|---|
 | Research (continuous) | `RESEARCH.md` | Which methods and technologies are justified, and how will we measure them? |
 | Frame | `PROBLEM.md` | Why does 7lens exist, for whom, and what does it deliver? |
@@ -70,7 +70,7 @@ The **PRD** states product intent. The **SRS** states acceptance conditions. The
 - A2A: https://a2a-protocol.org/latest/specification/
 - Agent Client Protocol: https://agentclientprotocol.com/
 
-## v1.5 : Memory & Learning domain across ETF
+## Source edition 1.5: Memory & Learning across the design
 
 Long-term learning is a **product behavior and bounded context**, not an isolated feature or an append-only section. Its scopes overlap (domain ↔ repository ↔ project); all six documents specify rules for ownership, sharing, transfer and evaluation:
 
@@ -105,15 +105,17 @@ Native Git integration has been made explicit in the PRD, SRS, system design and
 
 ## Documentation governance
 
-The owner requested that only the new 7lens design be recorded before continuing development. The six ETF v1.5 documents are the product baseline. Existing 7review code and earlier documentation remain historical references; their implementation claims and architecture do not establish delivery of this design. This change neither archives the repository nor freezes the legacy runtime.
+This branch contains only the new 7lens design and its documentary guidance. The previous implementation, deployment, documentation site and conflicting specifications have been removed. Prior code remains accessible in Git history. The six documents imported from source edition 1.5 define the new product; they do not report an implemented system.
+
+7lens is the product name. The framework acronym in the source archive name is not a product name, design title or release designation.
 
 The documentary model follows [Tak docs](https://github.com/Y4NN777/tak/tree/20ac235d756f7ea192bbd5cf427056c2459395c8/docs) and its documentation/evidence governance at that revision. Tak's technology, product requirements and story identifiers are not imported.
 
 | Responsibility | Canonical document |
 | --- | --- |
 | Continuous research, hypotheses and experiments | [RESEARCH.md](RESEARCH.md) |
-| Product purpose, users and journeys, the ETF PRD | [PROBLEM.md](PROBLEM.md) |
-| Sole behavioral specification, acceptance IDs and implementation sequence, the ETF SRS | [SPEC.md](SPEC.md) |
+| Product purpose, users and journeys, the PRD | [PROBLEM.md](PROBLEM.md) |
+| Sole behavioral specification, acceptance IDs and implementation sequence, the SRS | [SPEC.md](SPEC.md) |
 | Domain meaning, boundaries, lifecycle and invariants | [DESIGN.md](DESIGN.md) |
 | Software responsibilities, adapters and deployment | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | Live work queue and status | [TODO.md](../TODO.md) |
@@ -121,7 +123,7 @@ The documentary model follows [Tak docs](https://github.com/Y4NN777/tak/tree/20a
 | Agent and review guidance | [AGENTS.md](../AGENTS.md), [REVIEW.md](../REVIEW.md) |
 | Contribution provenance | [AI_USAGE.md](../AI_USAGE.md) and dated records in `ai-usage/` |
 
-Follow ETF Frame, Design, Build and Verify. Preserve requirements and identifiers. Correct conflicts in the document that owns the responsibility. Do not add competing specifications, roadmaps or per-story status documents. Do not infer implemented behavior from a design, code sample, fixture or historical runtime test. Do not mark an acceptance case passing without current observed evidence.
+Follow Frame, Design, Build and Verify. Preserve requirements and identifiers. Correct conflicts in the document that owns the responsibility. Do not add competing specifications, roadmaps or per-story status documents. Do not infer implemented behavior from a design, code sample, fixture or historical runtime test. Do not mark an acceptance case passing without current observed evidence.
 
 The nine vertical slices from architecture section 14 are preserved in SPEC section 12 so that sequencing has one owner. No new product requirement or implementation story is introduced here. Build remains pending; technical gates in the source documents stay open.
 
@@ -140,4 +142,4 @@ Archive SHA-256: `c2ad11de272568471a5fd2e1487b93eecb6665b4e0965eddf3db06b84db897
 | `architecture.md` | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | `README.md` | This document |
 
-Editorial adaptations are limited to documentary control, canonical file references, simple punctuation, explicit Markdown hard breaks and the implementation-sequence relocation described above. The archive's candidate choices and executable validation gates remain qualified. Its research citations and integration facts are carried forward as source content, not independently reverified by this import.
+Editorial adaptations are limited to documentary control, canonical file references, product naming and stage labels, simple punctuation, explicit Markdown hard breaks and the implementation-sequence relocation described above. The archive's candidate choices and executable validation gates remain qualified. Its research citations and integration facts are carried forward as source content, not independently reverified by this import.
