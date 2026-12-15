@@ -8,7 +8,7 @@ The design specifies a modular Go application with a DDD core, native Git integr
 
 ## Project status
 
-This repository contains the product design and specification, plus a static project presentation. Implementation has not started. Integration behavior, isolation, safe replay, format efficiency and interoperability still require executable validation. Earlier implementation files are available in Git history.
+This repository contains the product design and specification, plus a static project presentation. Implementation is in progress. Integration behavior, isolation, safe replay, format efficiency and interoperability still require executable validation. Earlier implementation files are available in Git history.
 
 ## Documentation
 

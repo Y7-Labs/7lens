@@ -37,3 +37,5 @@ Observed verification:
 - Runtime tests: NOT RUN, no product runtime exists. Checks above concern only the presentation and publication setup.
 
 Publication is performed through a task PR to `develop`, then a separate promotion to `main`, retaining commits without squash. The live page and former documentation routes must be checked after deployment before reporting replacement complete.
+
+The owner subsequently requested the simpler public status "Implementation in progress". Updated the page, README and live queue accordingly. This is a project-status statement, not a claim that a particular runtime capability or release has passed acceptance.
